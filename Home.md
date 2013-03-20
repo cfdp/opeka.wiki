@@ -8,8 +8,10 @@ Features
 * Queue system
 * ban IP and whisper option for priviledged users
 
-The Opeka chat is still in an early stage of development. Contributors are welcome!
+The Opeka chat is still in an early stage of development. The "develop" branch is the recommended choice. Contributors are welcome!
 
 Instructions for setting up the Node.js server and modules can be found in this [Google document](https://docs.google.com/a/cyberhus.dk/document/d/1qJA_c-BThScp5ZiAx10VajpJYC5iabvyn2432kdxNpU/edit)- feel free to comment.
 
-We are working continously to improve the documentation... :)
+We are working continously to improve the documentation.
+
+The development of Opeka is sponsored by [Center for Digital Pædagogik](http://cfdp.dk).
