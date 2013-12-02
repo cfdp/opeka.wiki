@@ -1,4 +1,4 @@
-Welcome to the opeka wiki!
+Welcome to the Opeka wiki!
 
 Opeka is an Open Source counseling chat module for Drupal 7, based on Node.js and NowJS. The chat module is primarily meant for counseling, but could easily be used in other contexts.
 
