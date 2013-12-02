@@ -1,5 +1,4 @@
-## Setup Drupal site
-Setup a Drupal 7 site as you normally would. 
+Setup a Drupal 7 site as you normally would, on the server [where Node.js is running already.](https://github.com/cfdp/opeka/wiki/Server-setup-instructions) . 
 
 1. Make a symbolic link called opeka in  sites/all/modules/custom, and point it to  the drupal files in the cloned repo,
 1. make sure all file permissions are ok in the Drupal directories, 
@@ -9,7 +8,7 @@ Setup a Drupal 7 site as you normally would.
 
 Note: Remember to set the configuration settings under 
 
-Configuration > Web Services > Opeka chat system. 
+    Configuration > Web Services > Opeka chat system. 
 
 Here you have to use the path for the Opeka server URL, provided in the example.
 
