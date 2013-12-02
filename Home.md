@@ -10,7 +10,7 @@ Features
 
 The Opeka chat is still in an early stage of development. The "develop" branch is the recommended choice. Contributors are welcome!
 
-Instructions for setting up the Node.js server and modules can be found in this [Google document](https://docs.google.com/a/cyberhus.dk/document/d/1qJA_c-BThScp5ZiAx10VajpJYC5iabvyn2432kdxNpU/edit)- feel free to comment.
+Instructions for setting up the Node.js server and modules can be found [here](https://github.com/cfdp/opeka/wiki/_pages) in the Wiki.
 
 We are working continously to improve the documentation.
 
