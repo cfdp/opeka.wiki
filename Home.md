@@ -7,6 +7,7 @@ Features
 * Group chat
 * Queue system
 * ban IP and whisper option for priviledged users
+* and much more.
 
 The Opeka chat is still in an early stage of development. The "develop" branch is the recommended choice. Contributors are welcome!
 
