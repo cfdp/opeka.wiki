@@ -9,7 +9,7 @@ Features
 * ban IP and whisper option for priviledged users
 * and much more.
 
-The Opeka chat is still in an early stage of development. The "develop" branch is the recommended choice. Contributors are welcome!
+The Opeka chat is still in an early stage of development. The "cfdp.devel" branch is the recommended choice. Contributors are welcome!
 
 Instructions for setting up the Node.js server and modules can be found [here](https://github.com/cfdp/opeka/wiki/_pages) in the Wiki.
 
