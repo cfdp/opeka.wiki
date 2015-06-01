@@ -48,18 +48,26 @@ And add this to the end:
 
 Now we need to install the modules that the chat requires. This should be done with npm
 
-They should be installed globally, since we want to be able to run separate instances of the chat by different users simultaneously.
+Based on this
+
+http://stackoverflow.com/questions/9133784/node-version-manager-nvm-npm-installing-modules-to-common-folder
+
+we need to install the npm modules locally - ie. in the user directory. And if we need any available from the command line, they should (also) be installed globally.
 
 We need to install the following:
 
-`$ npm install -g drupal@latest`
-`$ npm install -g now@latest`
-`$ npm install -g node-uuid@latest`
-`$ npm install -g underscore@latest`
-`$ npm install -g async@latest`
-`$ npm install -g nconf@latest`
-`$ npm install -g winston@latest`
-`$ npm install -g emoticons@latest`
+So we go to the opeka/nodejs dir and do
+
+`$ npm install drupal@latest`
+`$ npm install now@latest`
+`$ npm install node-uuid@latest`
+`$ npm install underscore@latest`
+`$ npm install async@latest`
+`$ npm install nconf@latest`
+`$ npm install winston@latest`
+`$ npm install emoticons@latest`
+
+(@todo: actually this should be done by running `npm init` in the nodejs dir and then the right package.json should be generated to the benefit and general happiness of future generations who can then install the modules by running `npm install <xxx>`.)
 
 While installing drupal, you might get an the error including the text:
 
