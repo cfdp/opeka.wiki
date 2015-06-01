@@ -90,7 +90,7 @@ It might be necessary to make the symlinks to the executables for node and npm.
 
 It might also be necessary to add the node modules to your PATH
 
-`export NODE_PATH=/home/<youruser>/.nvm/current/node_modules`
+`export NODE_PATH=/home/<youruser>/.nvm/current/lib/node_modules`
 
 ## Install and configure the CuraChat app
 
