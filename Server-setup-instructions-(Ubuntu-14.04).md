@@ -81,7 +81,7 @@ Now we need to adjust the socket.io version to the one before v. 1.0, because no
 
 cd to
 
-`/home/<youruser>/.nvm/v0.10.25/lib/node_modules/now`
+`/<yourpath>/opeka/nodejs/node_modules/now`
 
 `npm uninstall socket.io`
 
@@ -91,8 +91,10 @@ and then
 
 It might be necessary to make the symlinks to the executables for node and npm.
 
-`root@olfusa:/usr/bin# ln -s /home/<youruser>/.nvm/current/bin/node node`
-`root@olfusa:/usr/bin# ln -s /home/<youruser>/.nvm/current/bin/npm npm`
+cd 
+
+`/usr/local/bin# ln -s /home/<youruser>/.nvm/current/bin/node node`
+`/usr/local/bin# ln -s /home/<youruser>/.nvm/current/bin/npm npm`
 
 (@todo - describe in detail)
 
