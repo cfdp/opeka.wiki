@@ -94,7 +94,11 @@ cd
 `/usr/local/bin# ln -s /home/<youruser>/.nvm/current/bin/node node`
 `/usr/local/bin# ln -s /home/<youruser>/.nvm/current/bin/npm npm`
 
-(@todo - this should not be necessary - something must be messed up with the PATHs. Maybe following the guidelines here can help? http://stackoverflow.com/questions/10081293/install-npm-into-home-directory-with-distribution-nodejs-package-ubuntu)
+(@todo - this should not be necessary - something must be messed up with the PATHs. Maybe following the guidelines here can help? 
+
+http://tnovelli.net/blog/blog.2011-08-27.node-npm-user-install.html
+
+http://stackoverflow.com/questions/10081293/install-npm-into-home-directory-with-distribution-nodejs-package-ubuntu)
 
 It might also be necessary to add the node modules to your PATH
 
@@ -141,7 +145,6 @@ See more instructions on the Drupal site setup page.
 `cd /home/<youruser>/opeka/nodejs`
 
 setup a new file config.json with the right credentials and remember to protect it from prying eyes
-
 
 
 
