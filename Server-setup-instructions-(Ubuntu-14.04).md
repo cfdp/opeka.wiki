@@ -52,9 +52,7 @@ Based on this
 
 http://stackoverflow.com/questions/9133784/node-version-manager-nvm-npm-installing-modules-to-common-folder
 
-we need to install the npm modules locally - ie. in the user directory. And if we need any available from the command line, they should (also) be installed globally.
-
-We need to install the following:
+we need to install the npm modules locally - ie. in the project directory. And if we need any modules available from the command line, they should be installed globally.
 
 So we go to the opeka/nodejs dir and do
 
