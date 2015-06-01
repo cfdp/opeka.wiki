@@ -26,7 +26,7 @@ Node v. 10 is the current for Ubuntu, so let's go for that
 
 `nvm install 0.10.25`
 
-Install the required modules
+## Install the required modules
 
 Now we need to install the modules that the chat requires. This should be done with npm
 
@@ -35,7 +35,7 @@ They should be installed globally, since we want to be able to run separate inst
 We need to install the following:
 
 `$ npm install -g drupal@latest`
-`$ npm install -g now@latest    `
+`$ npm install -g now@latest`
 `$ npm install -g node-uuid@latest`
 `$ npm install -g underscore@latest`
 `$ npm install -g async@latest`
@@ -63,7 +63,7 @@ and then
 
 `npm install socket.io@0.9.16`
 
-Install and configure the CuraChat app
+## Install and configure the CuraChat app
 
 Now it's time to go to your web app directory and install the opeka app in a directory not directly accessible by the web server.
 
