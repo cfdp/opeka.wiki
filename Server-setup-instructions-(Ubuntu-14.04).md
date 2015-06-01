@@ -71,7 +71,7 @@ Now it's time to go to your web app directory and install the opeka app in a dir
 
 `git clone git@github.com:cfdp/opeka.git .`
 
-to setup the Drupal site, you can start out with the CuraChat  base repo
+to setup the Drupal site, you can start out with the CuraChat base repo
 
 `git clone git@github.com:benjamin-dk/cura-chat-base.git`
 
@@ -97,7 +97,9 @@ cd to your themes dir and make a symbolic link to the theme
 
 `ln -s /home/<youruser>/cura-chat-theme/ cura-chat-theme`
 
-Configure the Node.js chat app
+See more instructions on the Drupal site setup page.
+
+## Configure the Node.js chat app
 
 `cd /home/<youruser>/opeka/nodejs`
 
