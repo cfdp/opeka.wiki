@@ -94,7 +94,7 @@ cd
 `/usr/local/bin# ln -s /home/<youruser>/.nvm/current/bin/node node`
 `/usr/local/bin# ln -s /home/<youruser>/.nvm/current/bin/npm npm`
 
-(@todo - describe in detail)
+(@todo - this should not be necessary - something must be messed up with the PATHs)
 
 It might also be necessary to add the node modules to your PATH
 
