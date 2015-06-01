@@ -81,9 +81,9 @@ and then
 
 `npm install socket.io@0.9.16`
 
+It might be necessary to make the symlinks to the executables for node and npm.
 
-
-### 
+(@todo - describe in detail)
 
 ## Install and configure the CuraChat app
 
