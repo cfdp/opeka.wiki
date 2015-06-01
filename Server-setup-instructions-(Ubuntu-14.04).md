@@ -83,7 +83,14 @@ and then
 
 It might be necessary to make the symlinks to the executables for node and npm.
 
+`root@olfusa:/usr/bin# ln -s /home/<youruser>/.nvm/current/bin/node node`
+`root@olfusa:/usr/bin# ln -s /home/<youruser>/.nvm/current/bin/npm npm`
+
 (@todo - describe in detail)
+
+It might also be necessary to add the node modules to your PATH
+
+`export NODE_PATH=/home/<youruser>/.nvm/current/node_modules`
 
 ## Install and configure the CuraChat app
 
@@ -126,8 +133,6 @@ See more instructions on the Drupal site setup page.
 `cd /home/<youruser>/opeka/nodejs`
 
 setup a new file config.json with the right credentials and remember to protect it from prying eyes
-
-
 
 
 
