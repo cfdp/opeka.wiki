@@ -1,0 +1,121 @@
+_This page is still not completely done, so be patient..._
+
+Contents
+* Install Node.js with nvm
+* Install the required modules
+* Install and configure the CuraChat app
+* Configure the Node.js chat app
+
+(See the archive page for older versions of Ubuntu)
+
+## Install Node.js with nvm
+
+Following this (Using nvm for flexibility - and we get npm in the package as well)
+
+https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ubuntu-14-04-server
+
+`sudo apt-get update`
+
+`sudo apt-get install build-essential libssl-dev`
+
+Git is also a requirement, so install that as well, if you didn't already.
+
+`wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.25.4/install.sh | bash`
+
+Node v. 10 is the current for Ubuntu, so let's go for that
+
+`nvm install 0.10.25`
+
+Install the required modules
+
+Now we need to install the modules that the chat requires. This should be done with npm
+
+They should be installed globally, since we want to be able to run separate instances of the chat by different users simultaneously.
+
+We need to install the following:
+
+`$ npm install -g drupal@latest`
+`$ npm install -g now@latest    `
+`$ npm install -g node-uuid@latest`
+`$ npm install -g underscore@latest`
+`$ npm install -g async@latest`
+`$ npm install -g nconf@latest`
+`$ npm install -g winston@latest`
+`$ npm install -g emoticons@latest`
+
+While installing drupal, you might get an the error including the text:
+
+`You need to install postgresql-server-dev-X.Y for building a server-side extension or libpq-dev for building a client-side application.`
+
+Solution:
+
+`sudo apt-get install libpq-dev`
+
+Now we need to adjust the socket.io version to the one before v. 1.0, because now.js hasn't been updated to use the latest socket.io
+
+cd to
+
+`/home/<youruser>/.nvm/v0.10.25/lib/node_modules/now`
+
+`npm uninstall socket.io`
+
+and then
+
+`npm install socket.io@0.9.16`
+
+Install and configure the CuraChat app
+
+Now it's time to go to your web app directory and install the opeka app in a directory not directly accessible by the web server.
+
+`cd /home/<youruser>/`
+
+`git clone git@github.com:cfdp/opeka.git .`
+
+to setup the Drupal site, you can start out with the CuraChat  base repo
+
+`git clone git@github.com:benjamin-dk/cura-chat-base.git`
+
+Now make a symbolic link to the chat module from your Drupal installation
+
+`cd sites/all/modules/custom`
+
+`ln -s /home/<youruser>/opeka/drupal_module opeka `
+
+Activate the opeka module and jquery update - in jquery update remember to use v. 1.7!
+
+If you want to use the CuraChat Bootstrap theme (recommended)
+
+`drush dl bootstrap`
+
+Download the subtheme
+
+`cd /home/<youruser>`
+
+`git clone git@github.com:cfdp/cura-chat-theme.git `
+
+cd to your themes dir and make a symbolic link to the theme
+
+`ln -s /home/<youruser>/cura-chat-theme/ cura-chat-theme`
+
+Configure the Node.js chat app
+
+`cd /home/<youruser>/opeka/nodejs`
+
+setup a new file config.json with the right credentials and remember to protect it from prying eyes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
