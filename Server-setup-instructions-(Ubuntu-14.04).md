@@ -20,11 +20,29 @@ https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ub
 
 Git is also a requirement, so install that as well, if you didn't already.
 
+To install nvm:
+
 `wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.25.4/install.sh | bash`
 
 Node v. 10 is the current for Ubuntu, so let's go for that
 
 `nvm install 0.10.25`
+
+You may need to tweak your bash profile to get nvm sourced at login (taken from the comments section in the tutorial above):
+
+`vi ~/.bashrc`
+
+And add this to the end:
+
+`source ~/.nvm/nvm.sh`
+
+Now, as root (of course):
+
+`vi /etc/bash.bashrc`
+
+And add this to the end:
+
+`export NVM_SYMLINK_CURRENT=true`
 
 ## Install the required modules
 
@@ -62,6 +80,10 @@ cd to
 and then
 
 `npm install socket.io@0.9.16`
+
+
+
+### 
 
 ## Install and configure the CuraChat app
 
