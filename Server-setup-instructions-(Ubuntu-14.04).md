@@ -1,5 +1,53 @@
 _This page is still not completely done, so be patient..._
 
+# Suggestion for server setup
+
+Ubuntu 14.04 Virtual Machine with Vagrant (tested on Mac OS X 10.12. 1)
+
+Box:
+
+    https://atlas.hashicorp.com/puphpet/boxes/ubuntu1404-x64
+
+When booting the vm this error might occur
+
+    [default] GuestAdditions versions on your host (5.1.2) and guest (5.0.26) do not match.
+
+The following plugin might help
+
+    vagrant plugin install vagrant-vbguest
+
+This makes sure the GuestAdditions match.
+
+Update the vm:
+
+    sudo apt-get update && sudo apt-get upgrade -y
+
+Issues with those pesky locale settings? Try this little gem:
+
+    https://gist.github.com/benjamin-dk/b6ad9116254689fd59ee1f05bc5322cf
+
+Now time to install the LAMP stack - e.g. with Virtualmin:
+
+    https://www.virtualmin.com/download.html
+
+##Setup virtual host and install CuraChat Drupal base
+
+Next task is to setup a virtual host (in this case curachat.com) that can run the Drupal site and deploy the CuraChat base code:
+
+    cd /home/curachat/public_html
+
+Remove any files that Virtualmin might have put in the directory
+
+    git clone https://github.com/benjamin-dk/cura-chat-base .
+
+You can get a database dump from https://github.com/benjamin-dk.
+
+## Install Node.js
+
+
+
+## Archive - Instructions for CuraChat v.1
+
 Contents
 * Install Node.js with nvm
 * Install the required modules
