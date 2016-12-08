@@ -1,6 +1,6 @@
 _This page is still not completely done, so be patient..._
 
-# Suggestion for server setup
+## Suggestion for setting up the dev stack
 
 Ubuntu 14.04 Virtual Machine with Vagrant (tested on Mac OS X 10.12. 1)
 
