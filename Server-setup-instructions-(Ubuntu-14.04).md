@@ -22,10 +22,6 @@ Update the vm:
 
     sudo apt-get update && sudo apt-get upgrade -y
 
-Issues with those pesky locale settings? Try this little gem:
-
-    https://gist.github.com/benjamin-dk/b6ad9116254689fd59ee1f05bc5322cf
-
 Now time to install the LAMP stack - e.g. with Virtualmin:
 
     https://www.virtualmin.com/download.html
@@ -44,7 +40,10 @@ You can get a database dump from https://github.com/benjamin-dk.
 
 ## Install Node.js
 
+The latest major version that CuraChat has been tested with is 6.x
 
+    curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - 
+    sudo apt-get install -y nodejs
 
 ## Archive - Instructions for CuraChat v.1
 
