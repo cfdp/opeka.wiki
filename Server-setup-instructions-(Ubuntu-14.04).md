@@ -28,7 +28,7 @@ Now time to install the LAMP stack - e.g. with Virtualmin:
 
 ##Setup virtual host and install CuraChat Drupal base
 
-Next task is to setup a virtual host (in this case curachat.com) that can run the Drupal site and deploy the CuraChat base code:
+Next task is to setup a virtual host that can run the Drupal site and deploy the CuraChat base code (I have chosen curachat.com as the virtual host name, but it could be anything):
 
     cd /home/curachat/public_html
 
@@ -36,7 +36,7 @@ Remove any files that Virtualmin might have put in the directory
 
     git clone https://github.com/benjamin-dk/cura-chat-base .
 
-You can get a database dump from https://github.com/benjamin-dk.
+You can get a database dump by contacting us at udvikling@greenvolcano.dk.
 
 ## Install Node.js
 
@@ -45,7 +45,30 @@ The latest major version that CuraChat has been tested with is 6.x
     curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - 
     sudo apt-get install -y nodejs
 
-## Archive - Instructions for CuraChat v.1
+## Install Opeka
+
+I usually put the Opeka project in the home folder
+
+    cd /home/curachat
+
+    git clone git://github.com/cfdp/opeka.git
+
+Now it is time to install the dependencies via npm - currently there is a compatibility problem with the drupal module, so we need to install a custom version
+
+    $ npm install git+https://git@github.com/benjamin-dk/drupal.git
+    $ npm install node-uuid@latest
+    $ npm install underscore@latest
+    $ npm install async@latest
+    $ npm install nconf@latest
+    $ npm install winston@latest
+    $ npm install emoticons@latest
+    $ npm install dnode@latest
+    $ npm install socket.io@latest
+    $ npm install shoe@latest
+    $ npm install ecstatic@latest
+
+
+## Warning - deprecated stuff below this line - Archive - Instructions for CuraChat v.1
 
 Contents
 * Install Node.js with nvm
