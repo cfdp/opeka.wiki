@@ -8,6 +8,8 @@ Box:
 
     https://atlas.hashicorp.com/puphpet/boxes/ubuntu1404-x64
 
+You need to forward port 3000 for the chat connection and 10000 if you want to use Virtualmin.
+
 When booting the vm this error might occur
 
     [default] GuestAdditions versions on your host (5.1.2) and guest (5.0.26) do not match.
@@ -28,11 +30,11 @@ Now time to install the LAMP stack - e.g. with Virtualmin:
 
 ### Setup virtual host and install CuraChat Drupal base
 
-Next task is to setup a virtual host that can run the Drupal site and deploy the CuraChat base code (I have chosen curachat.com as the virtual host name, but it could be anything):
+Next task is to setup a virtual host that can run the Drupal site and deploy the CuraChat base code (I have chosen curachat.com as the virtual host name with dev.curachat as alias, but it could be anything):
 
     cd /home/curachat/public_html
 
-Remove any files that Virtualmin might have put in the directory
+Remove any files that Virtualmin might have put in the directory before cloning the chat base:
 
     git clone https://github.com/benjamin-dk/cura-chat-base .
 
@@ -40,22 +42,22 @@ You can get a database dump by contacting us at udvikling@greenvolcano.dk.
 
 ### Install Node.js
 
-The latest major version that CuraChat has been tested with is 6.x
+The latest major version that CuraChat has been tested with is 6.x so install that
 
     curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - 
     sudo apt-get install -y nodejs
 
-###Install Opeka
+### Install Opeka
 
 I usually put the Opeka project in the home folder
 
     cd /home/curachat
 
-    git clone git://github.com/cfdp/opeka.git
+    git clone https://github.com/cfdp/opeka.git
 
 Now it is time to install the dependencies via npm.
 
-First some build dependencies:
+First add some build dependencies for Ubuntu:
 
     sudo apt-get install build-essential libssl-dev
 
@@ -72,6 +74,7 @@ currently there is a compatibility problem with the drupal module, so we need to
     $ npm install socket.io@latest
     $ npm install shoe@latest
     $ npm install ecstatic@latest
+    $ npm install validator@latest
 
 ### Setup symlinks to Drupal theme and Opeka module
 
