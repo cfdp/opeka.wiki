@@ -1,6 +1,6 @@
 _This page is still not completely done, so be patient..._
 
-###Suggestion for setting up the dev stack
+### Suggestion for setting up the dev stack
 
 Ubuntu 14.04 Virtual Machine with Vagrant (tested on Mac OS X 10.12. 1)
 
@@ -26,7 +26,7 @@ Now time to install the LAMP stack - e.g. with Virtualmin:
 
     https://www.virtualmin.com/download.html
 
-###Setup virtual host and install CuraChat Drupal base
+### Setup virtual host and install CuraChat Drupal base
 
 Next task is to setup a virtual host that can run the Drupal site and deploy the CuraChat base code (I have chosen curachat.com as the virtual host name, but it could be anything):
 
@@ -38,7 +38,7 @@ Remove any files that Virtualmin might have put in the directory
 
 You can get a database dump by contacting us at udvikling@greenvolcano.dk.
 
-## Install Node.js
+### Install Node.js
 
 The latest major version that CuraChat has been tested with is 6.x
 
@@ -73,7 +73,7 @@ currently there is a compatibility problem with the drupal module, so we need to
     $ npm install shoe@latest
     $ npm install ecstatic@latest
 
-###Setup symlinks to Drupal theme and Opeka module
+### Setup symlinks to Drupal theme and Opeka module
 
 Add the symlink to the Opeka module
 
@@ -89,6 +89,9 @@ Add the CuraChat theme to the home folder:
 
     git clone https://github.com/cfdp/cura-chat-theme.git
 
+Add symlink to the CuraChat theme
+
+    ln -s /home/curachat/opeka/drupal_module /home/curachat/public_html/sites/all/modules/custom/opeka
 
 ## Warning - deprecated stuff below this line - Archive - Instructions for CuraChat v.1
 
