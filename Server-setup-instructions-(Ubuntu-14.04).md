@@ -117,7 +117,7 @@ http://dev.curachat/admin/config/services/opeka
 
 In the field Opeka server URL add:
 
-    http://dev.curachat:3010/connect.js
+    http://dev.curachat:3000/connect.js
 
 ### Time to chat!
 
