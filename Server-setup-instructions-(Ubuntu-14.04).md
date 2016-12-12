@@ -91,7 +91,7 @@ Add the CuraChat theme to the home folder:
 
 Add symlink to the CuraChat theme
 
-    ln -s /home/curachat/opeka/drupal_module /home/curachat/public_html/sites/all/modules/custom/opeka
+    ln -s /home/curachat/cura-chat-theme /home/curachat/public_html/sites/all/themes/cura-chat-theme
 
 ## Warning - deprecated stuff below this line - Archive - Instructions for CuraChat v.1
 
