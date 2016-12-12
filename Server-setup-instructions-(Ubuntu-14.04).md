@@ -40,6 +40,8 @@ Remove any files that Virtualmin might have put in the directory before cloning 
 
 You can get a database dump by contacting us at udvikling@greenvolcano.dk.
 
+Import the database and make sure the virtual host user can connect.
+
 ### Install Node.js
 
 The latest major version that CuraChat has been tested with is 6.x so install that
@@ -116,3 +118,15 @@ http://dev.curachat/admin/config/services/opeka
 In the field Opeka server URL add:
 
     http://dev.curachat:3010/connect.js
+
+### Time to chat!
+
+Start the Node.js chat:
+
+    cd /home/curachat/opeka/nodejs/
+
+    node main.js
+
+Login to the chat by going to
+
+http://dev.curachat/admin/opeka
