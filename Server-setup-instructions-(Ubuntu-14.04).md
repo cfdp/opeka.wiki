@@ -64,7 +64,6 @@ First add some build dependencies for Ubuntu:
 currently there is a compatibility problem with the drupal module, so we need to install a custom version
 
     $ npm install git+https://github.com/benjamin-dk/node-drupal.git
-    // $ npm install node-uuid@latest <--needed?
     $ npm install underscore@latest
     $ npm install async@latest
     $ npm install nconf@latest
