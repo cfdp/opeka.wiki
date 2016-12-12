@@ -53,10 +53,16 @@ I usually put the Opeka project in the home folder
 
     git clone git://github.com/cfdp/opeka.git
 
-Now it is time to install the dependencies via npm - currently there is a compatibility problem with the drupal module, so we need to install a custom version
+Now it is time to install the dependencies via npm.
 
-    $ npm install git+https://git@github.com/benjamin-dk/drupal.git
-    $ npm install node-uuid@latest
+First some build dependencies:
+
+    sudo apt-get install build-essential libssl-dev
+
+currently there is a compatibility problem with the drupal module, so we need to install a custom version
+
+    $ npm install git+https://github.com/benjamin-dk/node-drupal.git
+    // $ npm install node-uuid@latest <--needed?
     $ npm install underscore@latest
     $ npm install async@latest
     $ npm install nconf@latest
