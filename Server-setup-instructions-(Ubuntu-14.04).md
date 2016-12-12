@@ -105,7 +105,7 @@ We also need to supply the right credentials for the chat
 
 Fill in the correct information
 
-You can now login to the Drupal site
+You can now login to the Drupal site (with the credentials given along with the database)
 
 ### Add correct path to connect.js
 
@@ -115,4 +115,4 @@ http://dev.curachat/admin/config/services/opeka
 
 In the field Opeka server URL add:
 
-http://dev.curachat:3010/connect.js
+    http://dev.curachat:3010/connect.js
