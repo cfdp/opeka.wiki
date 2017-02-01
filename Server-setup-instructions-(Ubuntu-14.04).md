@@ -1,5 +1,3 @@
-_This page is still not completely done, so be patient..._
-
 ### Suggestion for setting up the dev stack
 
 Ubuntu 14.04 Virtual Machine with Vagrant (tested on Mac OS X 10.12. 1)
@@ -63,19 +61,11 @@ First add some build dependencies for Ubuntu:
 
     sudo apt-get install build-essential libssl-dev
 
-currently there is a compatibility problem with the drupal module, so we need to install a custom version
+The package.json has just been updated to reflect a working setup so use that for installing the modules.
 
-    $ npm install git+https://github.com/benjamin-dk/node-drupal.git
-    $ npm install underscore@latest
-    $ npm install async@latest
-    $ npm install nconf@latest
-    $ npm install winston@latest
-    $ npm install emoticons@latest
-    $ npm install dnode@latest
-    $ npm install socket.io@latest
-    $ npm install shoe@latest
-    $ npm install ecstatic@latest
-    $ npm install validator@latest
+    $ npm install
+
+(Currently there is a compatibility problem with the drupal module, so we need to install a custom version)
 
 ### Setup symlinks to Drupal theme and Opeka module
 
