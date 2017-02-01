@@ -66,6 +66,7 @@ The package.json (will be updated very soon)! reflects a working setup so use th
     $ npm install
 
 Until the package.json is in place, here's the list:
+
 async@2.1.4
 dnode@1.2.2
 drupal@0.5.3 (git+https://git@github.com/benjamin-dk/node-drupal.git#6468c10df64f4089b1b494f63fb5529e96a85966)
@@ -78,7 +79,6 @@ socket.io@1.7.2
 underscore@1.8.3
 validator@6.2.0
 winston@2.3.0
-
 
 (Currently there is a compatibility problem with the drupal module, so we need to install a custom version)
 
