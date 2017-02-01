@@ -80,6 +80,7 @@ Until the package.json is in place, here's the list:
 ├── validator@6.2.0
 └── winston@2.3.0
 
+
 (Currently there is a compatibility problem with the drupal module, so we need to install a custom version)
 
 ### Setup symlinks to Drupal theme and Opeka module
