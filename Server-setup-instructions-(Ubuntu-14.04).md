@@ -144,6 +144,12 @@ Start the Node.js chat:
 
     node main.js
 
-Login to the chat by going to
+Login to the chat as counselor by going to
 
 http://dev.curachat/admin/opeka
+
+Access the chat as anonymous client by going to
+
+http://dev.curachat/opeka
+
+(remember to adjust the settings in /home/curachat/opeka/nodejs/config.json to allow rooms to be listed)
