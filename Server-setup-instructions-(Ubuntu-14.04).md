@@ -87,6 +87,8 @@ Add symlink to the CuraChat theme
 
     ln -s /home/curachat/cura-chat-theme/ /home/curachat/public_html/sites/all/themes/cura-chat-theme
 
+**Note:** You must have [Bootstrap](https://www.drupal.org/project/bootstrap) theme downloaded to make this theme work.
+
 ###Setup config files
 
 Add the correct database and user information to the Drupal settings.php file
