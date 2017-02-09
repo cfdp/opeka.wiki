@@ -75,7 +75,7 @@ Add the symlink to the Opeka module
 
     mkdir /home/curachat/public_html/sites/all/modules/custom
 
-    ln -s /home/curachat/opeka/drupal_module /home/curachat/public_html/sites/all/modules/custom/opeka
+    ln -s /home/curachat/opeka/drupal_module/ /home/curachat/public_html/sites/all/modules/custom/opeka
 
 Add the CuraChat theme to the home folder:
 
@@ -85,7 +85,7 @@ Add the CuraChat theme to the home folder:
 
 Add symlink to the CuraChat theme
 
-    ln -s /home/curachat/cura-chat-theme /home/curachat/public_html/sites/all/themes/cura-chat-theme
+    ln -s /home/curachat/cura-chat-theme/ /home/curachat/public_html/sites/all/themes/cura-chat-theme
 
 ###Setup config files
 
