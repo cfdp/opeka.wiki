@@ -26,6 +26,21 @@ Now time to install the LAMP stack - e.g. with Virtualmin:
 
     https://www.virtualmin.com/download.html
 
+
+The following environment has been tested and works:
+
+    curachat@vm:~/opeka/nodejs$ node -v
+    v6.9.4
+
+    curachat@vm:~/opeka/nodejs$ mysql -V
+    mysql  Ver 14.14 Distrib 5.5.54, for debian-linux-gnu (x86_64) using readline 6.3
+
+    curachat@vm:~/opeka/nodejs$ php -v
+    PHP 5.5.9-1ubuntu4.20 (cli) (built: Oct  3 2016 13:00:37) 
+    Copyright (c) 1997-2014 The PHP Group
+    Zend Engine v2.5.0, Copyright (c) 1998-2014 Zend Technologies
+    with Zend OPcache v7.0.3, Copyright (c) 1999-2014, by Zend Technologies
+
 ### Setup virtual host and install CuraChat Drupal base
 
 Next task is to setup a virtual host that can run the Drupal site and deploy the CuraChat base code (I have chosen curachat.com as the virtual host name with dev.curachat as alias, but it could be anything):
