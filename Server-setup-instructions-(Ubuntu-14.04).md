@@ -82,6 +82,24 @@ The package.json (at the present time only on the develop branch) reflects a wor
 
 (Currently there is a compatibility problem with the drupal module, therefore the need to install a custom version)
 
+Your module list should look something like this:
+
+    curachat@vm:~/opeka/nodejs/node_modules$ npm list --depth=0
+
+    opeka@2.3.9 /home/curachat/opeka/nodejs
+    ├── async@2.1.4
+    ├── dnode@1.2.2
+    ├── drupal@0.5.3 (git+https://git@github.com/benjamin-dk/node-drupal.git#6468c10df64f4089b1b494f63fb5529e96a85966)
+    ├── ecstatic@2.1.0
+    ├── emoticons@0.1.8
+    ├── nconf@0.8.4
+    ├── node-uuid@1.4.7
+    ├── shoe@0.0.15
+    ├── socket.io@1.7.2
+    ├── underscore@1.8.3
+    ├── validator@6.2.0
+    └── winston@2.3.0
+
 ### Setup symlinks to Drupal theme and Opeka module
 
 Add the symlink to the Opeka module
