@@ -26,16 +26,18 @@ https://skanderborg.curachat.com/opeka-widgets/mixed
 
 Kode til indlejring af en widget på 3parts side
 
-`<iframe id="opeka-mixed-widget"`
-    `title="Cyberhus widget"`
-    `height="572"`
-    `width="412"`
-    `frameborder="0"`
-    `scrolling="no"`
-    `marginheight="0"`
-    `marginwidth="0"`
-    `src="https://demo.curachat.com/opeka-widgets/mixed">`
-`</iframe>`
+```
+<iframe id="opeka-mixed-widget"
+    title="Cyberhus widget"
+    height="572"
+    width="412"
+    frameborder="0"
+    scrolling="no"
+    marginheight="0"
+    marginwidth="0"
+    src="https://demo.curachat.com/opeka-widgets/mixed">
+</iframe>
+```
 
 Aktivering af en chat-installations widget
 
