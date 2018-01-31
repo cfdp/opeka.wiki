@@ -20,9 +20,7 @@ https://demo.curachat.com/node/2
 
 Widget URLs
 
-https://roskilde.curachat.com/opeka-widgets/mixed
-
-https://skanderborg.curachat.com/opeka-widgets/mixed
+https://demo.curachat.com/opeka-widgets/mixed
 
 Kode til indlejring af en widget på 3parts side
 
