@@ -17,7 +17,7 @@ When a user looses internet connection for a certain time e.g. 6 sec. (server si
 
 * While reconnecting 
     * the client should be presented with an alert box announcing the state
-    * other clients in the same room should see the label _(reconnecting...)_ after the client alias
+    * other clients in the same room should see the label _(reconnecting...)_ after the client alias in the user list
 * The reconnection attempt should continue as defined in "Max reconnection attempts" - but a timeout should also be defined server side to prevent clients from abusing / exploiting the reconnect feature.
 
 If the reconnection succeeds
