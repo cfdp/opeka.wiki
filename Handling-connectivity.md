@@ -22,3 +22,6 @@ When a user looses internet connection for a certain time e.g. 6 sec. (server si
 
 If the reconnection succeeds
 * the user should receive the "same state" as before - same room, same alias etc.
+
+Special case for the counselors when reconnecting:
+* The room should pause!
