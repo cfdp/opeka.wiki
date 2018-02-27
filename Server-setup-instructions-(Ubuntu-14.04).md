@@ -122,7 +122,7 @@ Add symlink to the CuraChat theme
 
 **Important note:** You must have [Bootstrap](https://www.drupal.org/project/bootstrap) theme (7.x-3.x) downloaded to make this theme work. Also required is the [jquery_update](https://www.drupal.org/project/jquery_update) module.
 
-###Setup config files
+### Setup config files
 
 Add the correct database and user information to the Drupal settings.php file
 
