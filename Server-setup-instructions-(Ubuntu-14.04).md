@@ -120,7 +120,7 @@ Add symlink to the CuraChat theme
 
     ln -s /home/curachat/cura-chat-theme/ /home/curachat/public_html/sites/all/themes/cura-chat-theme
 
-**Important note:** You must have [Bootstrap](https://www.drupal.org/project/bootstrap) theme (7.x-2.2) downloaded to make this theme work. Also required is the [jquery_update](https://www.drupal.org/project/jquery_update) module.
+**Important note:** You must have [Bootstrap](https://www.drupal.org/project/bootstrap) theme (7.x-3.x) downloaded to make this theme work. Also required is the [jquery_update](https://www.drupal.org/project/jquery_update) module.
 
 ###Setup config files
 
