@@ -5,7 +5,7 @@ Opeka is an Open Source counseling chat module for Drupal 7, based on Node.js an
 Features
 * 1-to-1 chat
 * Group chat
-* Queue system
+* Queue system (not functional currently)
 * ban IP and whisper option for privileged users
 * and much more.
 
