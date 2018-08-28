@@ -2,9 +2,11 @@ We really need to start testing more.
 
 ## Manual testing
 
-We use BrowserStack - generously providing free testing 👍 
+We use BrowserStack - generously providing free testing 👍
 
-There doesn't seem to be any easy established framework that we can use for testing the chat.
+## More advanced testing
+
+There doesn't seem to be any  established framework that we can use for testing the chat.
 
 https://stackoverflow.com/questions/24315512/how-to-test-two-interacting-browsers-e-g-chat-app
 
