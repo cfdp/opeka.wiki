@@ -1,8 +1,6 @@
 We really need to start testing more.
 
-Manual testing
-
-
+## Manual testing
 
 We use BrowserStack - generously providing free testing 👍 
 
