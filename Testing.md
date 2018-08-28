@@ -6,7 +6,7 @@ We use BrowserStack - generously providing free testing 👍
 
 ## More advanced testing
 
-There doesn't seem to be any  established framework that we can use for testing the chat.
+There doesn't seem to be any plug-n-play solutions that we can use for testing the chat, so there's some work to be done.
 
 https://stackoverflow.com/questions/24315512/how-to-test-two-interacting-browsers-e-g-chat-app
 
