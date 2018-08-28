@@ -1,4 +1,10 @@
-We really need to start testing.
+We really need to start testing more.
+
+Manual testing
+
+
+
+We use BrowserStack - generously providing free testing 👍 
 
 There doesn't seem to be any easy established framework that we can use for testing the chat.
 
