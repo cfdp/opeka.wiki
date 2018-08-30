@@ -19,4 +19,4 @@ To embed a header widget on your page, paste the following code where you want t
 
 `chat-type` can optionally be set to `pair` or `group`, and will then reflect the state of pair chat or group chat rooms.
 
-Feel free to adjust the iframe settings to fit your particular layout.
+Feel free to adjust the iframe settings to fit your particular layout. The content layout is responsive, i.e. is designed to adjust to different screen sizes automatically.
