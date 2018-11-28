@@ -76,7 +76,7 @@ First add some build dependencies for Ubuntu:
 
     sudo apt-get install build-essential libssl-dev
 
-The package.json (at the present time only on the develop branch) reflects a working setup so use that for installing the modules.
+The package.json reflects a working setup so use that for installing the modules.
 
     $ npm install
 
@@ -86,19 +86,27 @@ Your module list should look something like this:
 
     curachat@vm:~/opeka/nodejs/node_modules$ npm list --depth=0
 
-    opeka@2.3.9 /home/curachat/opeka/nodejs
-    ├── async@2.1.4
-    ├── dnode@1.2.2
-    ├── drupal@0.5.3 (git+https://git@github.com/benjamin-dk/node-drupal.git#6468c10df64f4089b1b494f63fb5529e96a85966)
-    ├── ecstatic@2.1.0
-    ├── emoticons@0.1.8
-    ├── nconf@0.8.4
-    ├── node-uuid@1.4.7
-    ├── shoe@0.0.15
-    ├── socket.io@1.7.2
-    ├── underscore@1.8.3
-    ├── validator@6.2.0
-    └── winston@2.3.0
+```
+├── async@2.6.1
+├── browserify@16.2.3
+├── date-format@1.2.0
+├── dnode@1.2.2
+├── drupal@0.5.3 (git+https://git@github.com/benjamin-dk/node-drupal.git#6332d12272e779a1d03b89a673e11c42b628a271)
+├── ecstatic@2.2.1
+├── emoticons@0.1.8
+├── expect.js@0.3.1
+├── forever@0.10.11
+├── ipstack@0.1.1
+├── nconf@0.8.5
+├── node-uuid@1.4.8
+├── php-unserialize@0.0.1
+├── shoe@0.0.15 (git+https://git@github.com/benjamin-dk/shoe.git#83866a12723876fdb25df5823eacc1287de021ad)
+├── socket.io@1.7.4
+├── underscore@1.9.1
+├── useragent@2.3.0
+├── validator@7.2.0
+└── winston@2.4.4
+```
 
 ### Setup symlinks to Drupal theme and Opeka module
 
